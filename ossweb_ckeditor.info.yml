@@ -1,0 +1,15 @@
+name: OSSWeb Ckeditor
+type: module
+description: Adds enhancements to Ckeditor <br>
+  1) Set default html table width to 100% <br>
+  2) Set default html table padding 5px <br>
+  3) Set default html table margin and border to 0 <br>
+  4) Make html table summary required <br>
+  5) Remove CKeditor empty p tags <br>
+  6) Load Boostrap grid css/js in Ckeditor iframe when editing <br>
+core_version_requirement: ^8 || ^9 || ^10
+package: 'Custom'
+dependencies:
+# None
+version: '1.1.0'
+project: 'ossweb_ckeditor'

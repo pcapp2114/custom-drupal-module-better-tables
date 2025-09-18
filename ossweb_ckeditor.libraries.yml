@@ -1,0 +1,12 @@
+ossweb_ckeditor:
+  version: 1.x
+  css:
+    theme:
+      css/ossweb_ckeditor.css: {}
+  js:
+    js/ossweb_ckeditor.js: { }
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/drupalSettings
+    - core/ckeditor
